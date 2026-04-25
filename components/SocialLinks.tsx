@@ -81,7 +81,7 @@ export const socialLinks = [
   {
     id: 2,
     title: "LinkedIn Profile",
-    link: "",
+    link: "https://github.com",
     svg: (
       <svg
         xmlns="http://www.w3.org/2000/svg"

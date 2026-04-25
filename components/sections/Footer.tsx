@@ -59,19 +59,19 @@ const Footer = () => {
           <h3 className="text-lg font-semibold mb-4">Quick Link</h3>
           <ul className="space-y-2 text-gray-400">
             <li className="hover:text-white">
-              <a href="#">Home</a>
+              <a href="/">Home</a>
             </li>
             <li className="hover:text-white">
-              <a href="#">About us</a>
+              <a href="/about">About us</a>
             </li>
             <li className="hover:text-white">
-              <a href="#">Offerings</a>
+              <a href="/offering">Offerings</a>
             </li>
             <li className="hover:text-white">
-              <a href="#">Projects</a>
+              <a href="/projects">Projects</a>
             </li>
             <li className="hover:text-white">
-              <a href="#">Blog</a>
+              <a href="/blog">Blogs</a>
             </li>
           </ul>
         </div>
@@ -90,7 +90,7 @@ const Footer = () => {
               <a href="#">Testimonial</a>
             </li>
             <li className="hover:text-white">
-              <a href="#">Contact</a>
+              <a href="/contact">Contact</a>
             </li>
             <li className="hover:text-white">
               <a href="#">

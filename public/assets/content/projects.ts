@@ -72,7 +72,7 @@ export const projects : ProjectCardProps[] = [
     image: MusicApp,
     desc: "A music streaming app with a sleek interface and powerful features.",
     tag: "Development",
-    link: ""
+    link: "https://spotify.com"
   },
   {
     id: 7,

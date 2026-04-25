@@ -1,6 +1,6 @@
 // import AboutSection from "@/components/sections/AboutSection"
 import BlogSection from "@/components/sections/BlogSection"
-// import ContactSection from "@/components/sections/ContactSection"
+import ContactSection from "@/components/sections/ContactSection"
 import HeroSection from "@/components/sections/HeroSection"
 import MouseSection from "@/components/sections/MouseSection"
 import Offerings from "@/components/sections/Offering"
@@ -16,7 +16,7 @@ export default function Home() {
       <WhyUsSection />
       <ProjectSection />
       <BlogSection />
-      {/* <ContactSection /> */}
+      <ContactSection /> 
     </main>
   )
 }

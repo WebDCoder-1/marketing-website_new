@@ -15,6 +15,7 @@ import { RoughNotation } from "react-rough-notation"
 import BlogCard from "@/components/BlogCard"
 import { BlogContent } from "@/components/sections/BlogSection"
 
+
 export default function BlogSection() {
   gsap.registerPlugin(ScrollTrigger)
   const sectionRef = useRef(null)
@@ -44,7 +45,6 @@ export default function BlogSection() {
     })
   }, [])
 
-  // Set Active Session
   const aboutSectionOnView = useScrollActive(sectionRef)
   const { setSection } = useSectionStore()
 

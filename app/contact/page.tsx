@@ -39,8 +39,6 @@ export default function ContactSection() {
     })
   }, [])
 
-  // Set Active Session
-
   const contactSectionOnView = useScrollActive(sectionRef)
 
   const { setSection } = useSectionStore()
