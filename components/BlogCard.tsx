@@ -5,7 +5,6 @@ import { ArrowRight, Edit } from "iconsax-react"
 import Image from "next/image"
 import Link from "next/link"
 import { Blog } from "./sections/BlogSection"
-import { useParams } from "next/navigation"
 
 interface Props {
   item: Blog
